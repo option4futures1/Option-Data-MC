@@ -1,71 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Two Sheet Tabs</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nifty & BNF Live OI Dashboard</title>
   <style>
-    body {
-      font-family: Arial, sans-serif;
+    html, body {
       margin: 0;
-      padding: 12px;
-      background: #f5f5f5;
-    }
-    .tabs {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 10px;
-    }
-    .tab-btn {
-      padding: 10px 18px;
-      border: 1px solid #ccc;
-      background: #fff;
-      cursor: pointer;
-      font-size: 14px;
-      border-radius: 6px;
-    }
-    .tab-btn.active {
-      background: #1a73e8;
-      color: #fff;
-      border-color: #1a73e8;
-    }
-    .tab-panel {
-      display: none;
-    }
-    .tab-panel.active {
-      display: block;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #0f172a;
     }
     iframe {
       width: 100%;
-      height: 1000px;
-      border: 0;
-      background: #fff;
+      height: 100%;
+      border: none;
+      display: block;
     }
   </style>
 </head>
 <body>
-
-  <div class="tabs">
-    <button class="tab-btn active" onclick="openTab(0)">Nifty</button>
-    <button class="tab-btn" onclick="openTab(1)">BNF</button>
-  </div>
-
-  <div class="tab-panel active">
-    <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRNkF-i5grpeIOpoGGLtNhTu_mr0WiNTxed1WDzbl1vFNl_JLL8mKkmoMB0Em_9WfYold-s4sp6IaWb/pubhtml?gid=234652244&amp;single=true&amp;widget=true&amp;headers=false" frameborder="0"></iframe>
-  </div>
-
-  <div class="tab-panel">
-    <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vRNkF-i5grpeIOpoGGLtNhTu_mr0WiNTxed1WDzbl1vFNl_JLL8mKkmoMB0Em_9WfYold-s4sp6IaWb/pubhtml?gid=1697407494&amp;single=true&amp;widget=true&amp;headers=false" frameborder="0"></iframe>
-  </div>
-
-  <script>
-    function openTab(index) {
-      const buttons = document.querySelectorAll('.tab-btn');
-      const panels = document.querySelectorAll('.tab-panel');
-      buttons.forEach((btn, i) => btn.classList.toggle('active', i === index));
-      panels.forEach((panel, i) => panel.classList.toggle('active', i === index));
-    }
-  </script>
-
+  <iframe src="https://script.google.com/macros/s/AKfycbzBXDCEV-Us1QxHHrYKYW2L11_umrACnxw-3hjjGGExrR0hzBECI3vGDeGEl8ZRtWd9IA/exec" allowfullscreen></iframe>
 </body>
 </html>
